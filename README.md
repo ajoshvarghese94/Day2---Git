@@ -27,27 +27,27 @@ Task	Description	Commands Used
 
 Part A - Screenshots
 
-![Task1](../git-init.png)
+![Task1](git-init.png)
 
-![Task2](../gitignore.png)
+![Task2](gitignore.png)
 
-![Task3](../task3.png) 
+![Task3](task3.png) 
 
-![Task4](../Task4.png) 
+![Task4](Task4.png) 
 
-![Task5](../Task5.png) 
+![Task5](Task5.png) 
 
-![Task6](../Task6.png) 
+![Task6](Task6.png) 
 
-![Task7](../Task7.png) 
+![Task7](Task7.png) 
 
-![Task8](../Task8.png) 
+![Task8](Task8.png) 
 
-![Task9](../Task9.png) 
+![Task9](Task9.png) 
 
-![Task10](../Task10.png) 
+![Task10](Task10.png) 
 
-![Task11](../Task11.png)
+![Task11](Task11.png)
 
 
 Part B – Interview Question Answers
